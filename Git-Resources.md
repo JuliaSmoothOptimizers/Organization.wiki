@@ -7,3 +7,4 @@
 * [Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet)
 * [Cheat Sheets in other languages](https://services.github.com/on-demand/resources/cheatsheets)
 * [Pro Git](https://git-scm.com/book/en/v2) (reference book)
+* [Git Flow](https://nvie.com/posts/a-successful-git-branching-model) an elaborate Git workflow
