@@ -1,4 +1,4 @@
 * [Atom](Atom)
 * [Vim](Vim)
-* [Sublime](Sublime)
+* [SublimeText](SublimeText)
 * [Emacs](Emacs)
