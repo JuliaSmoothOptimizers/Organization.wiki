@@ -1,0 +1,28 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "JSO-Specific-Resources.md",
+      "Julia-Resources.md",
+      "Code-Editors.md",
+      "Atom.md",
+      "Vim.md",
+      "SublimeText.md",
+      "Emacs.md",
+      "LaTeX-Resources.md",
+      "Other-OS-Specific-Settings.md",
+      "Other-Productivity-Tools.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
