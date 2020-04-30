@@ -1,0 +1,3 @@
+* [Abel's live streams](https://twitch.tv/abelsiqueira) with tutorials on Julia, JSO infrastructure, optimization and machine learning in English and Portuguese
+* [Abel's Youtube channel](https://www.youtube.com/channel/UCrHWmb1a2JW50QovKgkcKCQ) with tutorials on Julia, JSO infrastructure, optimization and machine learning in English and Portuguese
+* https://github.com/JuliaSmoothOptimizers/JSOTutorials.jl
