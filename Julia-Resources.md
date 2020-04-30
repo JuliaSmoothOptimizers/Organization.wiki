@@ -1,0 +1,11 @@
+![Julia logo](https://github.com/JuliaLang/julia-logo-graphics/blob/master/images/julia-logo-color.png)
+
+* [Official website](https://www.julialang.org)
+* [Official documentation](https://docs.julialang.org/en/v1)
+* [JuliaAcademy online courses](https://juliaacademy.com)
+* [A Concise Tutorial](https://syl1.gitbook.io/julia-language-a-concise-tutorial)
+* [Think Julia: How to Think Like a Computer Scientist](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)
+* [The Fast Track to Julia (cheat sheet)](https://juliadocs.github.io/Julia-Cheat-Sheet)
+* [Learn X in Y minutes: Julia](https://learnxinyminutes.com/docs/julia)
+* [Learn Julia the Hard Way](https://github.com/chrisvoncsefalvay/learn-julia-the-hard-way)
+* [More resources and tutorials](https://julialang.org/learning)
