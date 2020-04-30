@@ -7,6 +7,8 @@
       * [SublimeText](./SublimeText)
       * [Emacs](./Emacs)
   * [LaTeX Resources](./LaTeX-Resources)
+  * [Git Resources](./Git-Resources)
+  * [GitHub Resources](./GitHub-Resources)
   * [Other OS Specific Settings](./Other-OS-Specific-Settings)
   * [Other Productivity Tools](./Other-Productivity-Tools)
 
