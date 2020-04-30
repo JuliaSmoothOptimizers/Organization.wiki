@@ -1,5 +1,7 @@
 <img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" alt="Git logo" width="200">
 
+<p>&nbsp;</p>
+
 * [Official site](https://git-scm.com)
 * [Video tutorials](https://git-scm.com/videos)
 * [Interactive tutorial on branching](https://learngitbranching.js.org)
