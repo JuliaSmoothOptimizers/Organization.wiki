@@ -14,7 +14,21 @@
 
 Julia environments are walled gardens in which you can install a set of packages to work on a specific project.
 
-**more info needed**
+In order to avoid installing packages globally and running into version conflicts later, only install globally those packages that you will import while working on every project.
+For example:
+
+* [`Revise`](https://github.com/timholy/Revise.jl): a module to help reload the module you are currently developing without quitting/reloading Julia
+* [`OhMyREPL`](https://github.com/KristofferC/OhMyREPL.jl): a module to add syntax highlighting and automatically close parentheses at the REPL
+* [`IJulia`](https://github.com/JuliaLang/IJulia.jl): a module to work on Jupyter notebooks.
+
+Use environments to work on projects and install dependencies:
+```julia
+pkg> activate my_environment
+pkg> add NLPModels JSOSolvers
+julia> using NLPModels JSOSolvers
+```
+
+See the [`Pkg.jl`](https://github.com/JuliaLang/Pkg.jl) documentation for more information on environments.
 
 # Julia startup file
 
