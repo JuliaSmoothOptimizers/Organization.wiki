@@ -2,7 +2,7 @@
   * [JSO Specific Resources](./JSO-Specific-Resources)
   * [Julia Resources](./Julia-Resources)
   * [Code Editors](./Code-Editors)
-      * [Atom](./Atom)
+      * [VSCode](./VSCode)
       * [Vim](./Vim)
       * [SublimeText](./SublimeText)
       * [Emacs](./Emacs)
