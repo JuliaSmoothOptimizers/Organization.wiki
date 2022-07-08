@@ -40,7 +40,9 @@ atreplinit() do repl
   try
     @info "importing Revise"
     @eval using Revise
-    @async Revise.wait_steal_repl_backend()
+    if VERSION < v"1.7"
+      @async Revise.wait_steal_repl_backend()
+    end
   catch e
     @error "error while importing Revise" e
   end
@@ -48,11 +50,19 @@ atreplinit() do repl
   try
     @info "importing OhMyREPL"
     @eval using OhMyREPL
+    @async begin
+      # reinstall keybindings to work around https://github.com/KristofferC/OhMyREPL.jl/issues/166
+      sleep(1)
+      OhMyREPL.Prompt.insert_keybindings()
+      OhMyREPL.enable_autocomplete_brackets(false)
+    end
   catch e
     @error "error while importing OhMyREPL" e
   end
 end
 ```
+
+If you want, say, `LinearAlgebra` and `SparseArrays` to be loaded automatically each time you start Julia, they could be added in the same way to `startup.jl`.
 
 You can add to `startup.jl` functions that you expect to use often and that do not quite fit in a package.
 For instance, here is a function that runs a shell command and returns the standard output, standard error, and return code:
