@@ -85,3 +85,64 @@ function run_shell_cmd(cmd::Cmd)
   )
 end
 ```
+
+# Performance, Profiling and Benchmarking
+
+## Performance
+
+The first document to read is https://docs.julialang.org/en/v1/manual/performance-tips
+
+There is also a `performance-helpdesk` on the Julia Slack.
+
+## Profiling
+
+Profiling means gathering statistics on how much time each part of your code consumes.
+Once the most time-consuming parts have been identified, we can try and improve them to make them faster.
+
+* There is a [profiling](https://docs.julialang.org/en/v1/manual/profile) section in the Julia documentation;
+* The [ProfileView.jl](https://github.com/timholy/ProfileView.jl) module produces a visualization of the profiling statistics&mdash;it is a good idea to familiarize yourself with it as it can point you quickly to the bottlenecks of your code;
+* ProfileView.jl is [integrated with the Julia VSCode extension](https://www.julia-vscode.org/docs/stable/userguide/profiler).
+
+## Benchmarking
+
+Benchmarking your code helps you keep track of how fast your code is and how much memory it allocates.
+Memory allocation is usually a rather slow operation and should be avoided if possible. 
+In order to do so, code can be rearranged to preallocate vectors, matrices, etc., that we know in advance will be required and will be filled out by a solver or inside a model.
+That includes temporary storage, but also final values such as the final solution, the final multiplier estimates, and so forth.
+
+* Julia has a simple [`@time`](https://docs.julialang.org/en/v1/base/base/#Base.@time) macro that reports execution time&mdash;beware however that the first time you run a function, the timing will include the time taken by the compiler;
+* Julia has a simple [`@allocated`](https://docs.julialang.org/en/v1/base/base/#Base.@allocated) macro that reports the total memory allocated by an instruction or a function call;
+* while `@allocated` can be useful in unit tests, the [BenchmarkTools.jl](https://github.com/JuliaCI/BenchmarkTools.jl) package provides much more robust benchmark macros.
+
+Please become familiar with ProfileView and BenchmarkTools, and make it a habit to profile and benchmark your functions.
+
+# Style
+
+Please read https://docs.julialang.org/en/v1/manual/style-guide
+
+In addition, each JSO package tries to adhere to a certain style.
+The style rules are enforced by the [JuliaFormatter.jl](https://github.com/domluna/JuliaFormatter.jl) package and are defined in the [`.JuliaFormatter.toml`](https://github.com/JuliaSmoothOptimizers/LinearOperators.jl/blob/main/.JuliaFormatter.toml) found in most repositories.
+
+JuliaFormatter.jl integrates with various editors, including VSCode and Vim, so that you can format code locally before submitting a pull request.
+Please see https://github.com/domluna/JuliaFormatter.jl#editor-plugins for more information.
+
+# Logging
+
+Logging is an instrument that any function can use to display information as it progresses.
+It is extremely useful to display clean and clear information at each iteration of a solver to understand its behavior.
+Properly used logging can also help diagnose issues and identify bugs and delay the use of the debugger.
+
+* There is a [logging](https://docs.julialang.org/en/v1/stdlib/Logging) section in the Julia documentation;
+* The [SolverCore.jl](https://github.com/JuliaSmoothOptimizers/SolverCore.jl) module provides facilities to instrument your solver with logging.
+
+# Debugging
+
+Debugging is often a last resort but an extremely powerful tool to track sneaky hard to find bugs.
+There is a learning curve to learning how to properly use a debugger, but once understood, a few basic commands, discipline and some determination can help you find the toughest bugs.
+
+* The main package is [Debugger.jl](https://github.com/JuliaDebug/Debugger.jl);
+* The Julia debugger is [integrated with the Julia VSCode extension](https://www.julia-vscode.org/docs/stable/userguide/debugging).
+
+Other debugging-related packages are
+* [Traceur.jl](https://github.com/JunoLab/Traceur.jl);
+* [Cthulhu.jl](https://github.com/JuliaDebug/Cthulhu.jl).
